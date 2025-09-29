@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <header class="card-header">
+      <h1>Task Manager</h1>
+    </header>
+
+    <section class="controls">
+      <input id="titleInput" type="text" placeholder="Task title" />
+      <input id="descInput" type="text" placeholder="Short description" />
+      <input id="dueInput" type="date" />
+      <select id="prioSelect">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button id="addButton">Add</button>
+    </section>
+
+    <section class="toolbar">
+      <div class="filters">
+        <button data-filter="all" class="filter-btn">All</button>
+        <button data-filter="pending" class="filter-btn">Pending</button>
+        <button data-filter="completed" class="filter-btn">Completed</button>
+      </div>
+      <button id="clearAll" class="clear-btn">Clear All</button>
+    </section>
+
+    <section class="summary">
+      Total: <span id="totalSpan">0</span> |
+      Completed: <span id="doneSpan">0</span> |
+      Pending: <span id="pendingSpan">0</span>
+    </section>
+
+    <ul id="tasksList" class="tasks"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
